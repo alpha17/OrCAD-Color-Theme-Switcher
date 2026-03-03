@@ -1,0 +1,6 @@
+PyQt6
+pyqtdarktheme
+pytest
+pytest-qt
+pytest-mock
+pyinstaller
